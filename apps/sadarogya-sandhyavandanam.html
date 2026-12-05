@@ -59,12 +59,18 @@
             href="https://play.google.com/store/apps/details?id=com.sadaarogyya.sandhyavandanam"
             target="_blank"
             rel="noopener noreferrer"
-          >Google Play</a>
+          >Google Play (Android)</a>
+          <a
+            class="btn primary"
+            href="https://testflight.apple.com/join/cz1vMnFz"
+            target="_blank"
+            rel="noopener noreferrer"
+          >iPhone / iPad (TestFlight)</a>
           <a class="btn ghost" href="../donate.html">Donate</a>
           <a class="btn ghost" href="../support.html">Support</a>
         </div>
       <p class="muted" style="margin-top:1rem;font-size:0.82rem">
-        App Store link will be added here when the iPhone listing is live.
+        iPhone / iPad currently installs via Apple TestFlight (App Store link will replace this once live).
       </p>
     </header>
 
@@ -141,6 +147,21 @@
       <p class="foot-copy">© <span id="year"></span> Sada Vedic Apps</p>
     </div>
   </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('dl') !== '1') return;
+      var ua = navigator.userAgent || '';
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (isAndroid) {
+        window.location.replace('https://play.google.com/store/apps/details?id=com.sadaarogyya.sandhyavandanam');
+      } else if (isIOS) {
+        window.location.replace('https://testflight.apple.com/join/cz1vMnFz');
+      }
+    })();
+  </script>
 </body>
 </html>
