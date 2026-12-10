@@ -40,7 +40,7 @@
       <p class="lede">
         Authentic Vedic Panchangam, Gowri &amp; Bhaskara Muhurats, Nandi AI Advisor, Purohit Registry, Navagraha Chanting &amp; 108 Japa Mala.<br />
         Package ID: <code>com.sadasiva.panchangadarshini</code><br />
-        Last updated: 03 December 2026.
+        Last updated: 08 December 2026.
       </p>
     </header>
 
@@ -67,7 +67,16 @@
             <strong>Personal Birth Star (Janma Nakshatra):</strong> Your selected birth star used to calculate personalized Tara Balam, Tara Adhipati &amp; Vaara Adhipati details, Life Milestones, and auspicious timings is stored strictly in your device's local storage (SharedPreferences) and is <strong>never uploaded or shared</strong>.
           </li>
           <li>
-            <strong>Kundali &amp; Saved Horoscope Matchings:</strong> Birth charts, Lagna details, and saved Vivaha / Ashtakoota / Rajju / Vedha / Papasamyam horoscope matchings are stored strictly in your device's local SharedPreferences storage and are <strong>never uploaded or transmitted to any external server</strong>.
+            <strong>Personal Daily Muhurta, Birth Profiles &amp; Star Birthdays:</strong> Your saved Kundali birth profiles (name, relation, birth date/time, and birthplace coordinates), their link to Personal Daily Muhurta (Kshaurakarma / shaving &amp; haircut days, travel, work, Chandra Balam), and Family Janma Nakshatra Birthday dates are calculated and stored strictly in local <code>SharedPreferences</code> and are <strong>never uploaded or synced to any cloud server</strong>.
+          </li>
+          <li>
+            <strong>Kundali &amp; Saved Horoscope Matchings:</strong> Birth charts, Lagna details, and saved Vivaha / Ashtakoota / Rajju / Vedha / Papasamyam horoscope matchings are stored strictly in your device's local <code>SharedPreferences</code> storage and are <strong>never uploaded or transmitted to any external server</strong>.
+          </li>
+          <li>
+            <strong>Vrata Vidhi, Traditions &amp; Samagri Checklists:</strong> Selected Sampradaya/Shakha preferences (Smarta, Vaishnava, Rig/Yajur/Sama Veda), per-festival Samagri checklists, and the <em>Why We Do It</em> guides stay 100% locally on your device.
+          </li>
+          <li>
+            <strong>Optional City Search &amp; Place Name Lookup:</strong> Built-in cities and all astronomical calculations work 100% offline. If you explicitly type a custom town/village search or request a city name for GPS coordinates, the app performs an anonymous coordinate/text lookup via public geocoding APIs (OpenStreetMap Nominatim, Photon/Komoot, or Open-Meteo) with <strong>no account, device, or advertising identifiers</strong>.
           </li>
           <li>
             <strong>Nandi Vedic Advisor &amp; Muhurta Queries:</strong> Inquiries you ask Nandi (regarding Vivaha Muhurat, Upanayanam, Father &amp; Son star matching, property, or travel) are analyzed completely <strong>on-device</strong> via our embedded rule-based shastric engine. Your questions and personal horoscope inputs are never sent to external AI servers or cloud language models.
@@ -97,7 +106,7 @@
             <strong>Directory Browsing:</strong> Devotees can search, browse, filter by city or ceremony, and view Purohit profiles completely locally and anonymously. We do not track which profiles you view or contact.
           </li>
           <li>
-            <strong>Priest Self-Registration (Voluntary):</strong> Priests who choose to list their services voluntarily submit their name, father gotram, mother gotram, veda shakha, contact phone/WhatsApp, and city. This information is stored in the app's verified directory registry for public visibility so devotees can reach out for religious rites. Purohits may update or remove their entries at any time using their registration PIN.
+            <strong>Priest Self-Registration (Voluntary):</strong> Priests who choose to list their services voluntarily submit their name, father gotram, mother gotram, veda shakha, contact phone/WhatsApp, and city to our encrypted Purohit Registry database (hosted via Supabase with a Cloudflare edge proxy) solely for public directory listing so devotees can reach out for Vedic ceremonies. Purohits may edit or remove their entries at any time using their registration PIN.
           </li>
           <li>
             <strong>No Third-Party Brokers:</strong> We do not act as an intermediary, take commissions, or monitor priest-devotee communications. Devotees initiate calls or messages directly through their own phone dialer or WhatsApp.
@@ -128,12 +137,12 @@
             Used exclusively to deliver user-configured Sandhya reminders, Rahu Kalam alerts, and dynamic daily Muhurta schedule notifications configured by you.
           </li>
           <li>
-            <strong>Audio Playback &amp; Wake Lock (WAKE_LOCK):</strong>
-            Allows continuous chanting, temple chimes, and 108 Japa counting without the device screen sleeping mid-sadhana.
+            <strong>Microphone &amp; Speech Recognition (<code>RECORD_AUDIO</code> / iOS Speech Recognition — Optional):</strong>
+            Requested only when you tap the voice mic inside Nandi AI Advisor so your spoken question (in English, Telugu, Hindi, Kannada, or Tamil) can be transcribed into text. Audio is never saved, recorded persistently, or used for profiling.
           </li>
           <li>
-            <strong>Photo Library / Storage (Optional Sharing):</strong>
-            Used only when you explicitly choose to download or share the voluntary donation UPI QR code or app download link to your gallery/files.
+            <strong>Audio Playback, Media Service &amp; Wake Lock (<code>WAKE_LOCK</code> / <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong>
+            Allows continuous chanting, temple chimes, and 108 Japa counting without the screen sleeping mid-sadhana.
           </li>
         </ul>
       </section>
@@ -188,6 +197,7 @@
       <p class="foot-links">
         <a href="donate.html">Donate</a> ·
         <a href="support.html">Support</a> ·
+        <a href="terms.html">Terms of Use</a> ·
         <a href="mailto:kaka027rot2@gmail.com">kaka027rot2@gmail.com</a>
       </p>
       <p class="foot-copy">© <span id="year"></span> Sada Vedic Apps. All rights reserved.</p>
